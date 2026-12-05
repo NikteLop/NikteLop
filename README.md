@@ -26,9 +26,17 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Software Developer** with hands-on experience in **enterprise software development, application maintenance, and database management**. My background covers the full development lifecycle — from requirements gathering to production deployment — working on business-critical applications, legacy systems, web services, and relational databases.
+I'm a Software Developer with almost 5 years of experience in enterprise software development. I specialize in **C#, .NET and SQL Server**, and I have a full stack background with **PHP and Laravel**.
 
-I enjoy **solving complex technical problems**, analyzing existing systems, and building practical, maintainable software solutions.
+I have worked on business-critical systems, including:
+
+- 📡 A communication module integrated into a nationwide platform.
+- 🔄 The migration of administrative systems for prepaid management.
+- 🔌 REST and SOAP service integrations and legacy code improvement.
+
+I enjoy analyzing requirements, designing databases and building clean, maintainable solutions. I'm currently growing toward **software architecture**, and I'm using this profile to share projects built with modern .NET, clean architecture and automated testing.
+
+📫 **Open to opportunities** as Software Developer, Backend Developer or Full Stack Developer.
 
 | | |
 |---|---|
@@ -107,18 +115,6 @@ I enjoy **solving complex technical problems**, analyzing existing systems, and 
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NikteLop&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikteLop&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NikteLop&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
